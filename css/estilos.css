@@ -1,0 +1,188 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#0b1120;
+    color:#e5e7eb;
+    margin:0;
+    padding:20px;
+}
+
+h1,h2{
+    color:#60a5fa;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    background:#111827;
+    border:1px solid #1e3a5f;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.35);
+}
+
+.boton{
+    background:#2563eb;
+    color:white;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    display:inline-block;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background:#3b82f6;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#1e40af;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    border-bottom:1px solid #374151;
+}
+
+tr:hover{
+    background:#1f2937;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    margin-bottom:15px;
+    background:#1f2937;
+    color:white;
+    border:1px solid #374151;
+    border-radius:8px;
+}
+
+label{
+    font-weight:bold;
+}
+
+/* MENÚ ORDENAR */
+
+.dropdown{
+    position:relative;
+    display:inline-block;
+}
+
+.dropdown-content{
+    display:none;
+    position:absolute;
+    background:#111827;
+    min-width:200px;
+    border-radius:10px;
+    z-index:1000;
+}
+
+.dropdown:hover .dropdown-content{
+    display:block;
+}
+
+.dropdown-content a{
+    color:white;
+    padding:12px;
+    text-decoration:none;
+    display:block;
+}
+
+.dropdown-content a:hover{
+    background:#1e40af;
+}
+
+.submenu{
+    position:relative;
+}
+
+.submenu-content{
+    display:none;
+    position:absolute;
+    left:100%;
+    top:0;
+    background:#111827;
+    min-width:180px;
+    border-radius:10px;
+}
+
+.submenu:hover .submenu-content{
+    display:block;
+}
+form .boton{
+    margin-right:10px;
+    margin-top:10px;
+}
+
+button.boton{
+    font-size:16px;
+}
+/* FORMULARIOS */
+
+form{
+    margin-top:20px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#3b82f6;
+    box-shadow:0 0 8px rgba(59,130,246,.4);
+}
+
+button.boton{
+    font-size:16px;
+}
+
+form .boton{
+    margin-right:10px;
+    margin-top:10px;
+}
+
+/* CENTRAR FORMULARIOS */
+
+.formulario{
+    max-width:700px;
+    margin:auto;
+}
+
+/* TARJETAS MÁS ELEGANTES */
+
+.card h2{
+    margin-top:0;
+    margin-bottom:20px;
+}
+.formulario{
+    max-width:700px;
+    margin:auto;
+}
+
+form{
+    margin-top:20px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#3b82f6;
+    box-shadow:0 0 8px rgba(59,130,246,.4);
+}
+
+.card h2{
+    margin-top:0;
+    margin-bottom:20px;
+}
